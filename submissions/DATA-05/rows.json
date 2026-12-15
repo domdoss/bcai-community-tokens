@@ -1,0 +1,380 @@
+[
+  {
+    "org": "UVic Faculties of Engineering and Computer Science",
+    "city": "Victoria, BC",
+    "region": "vancouver-island",
+    "kind": "school",
+    "whatTheyDo": "The University of Victoria runs AI research through its Machine Intelligence Programme and computer science department, with grad students working on deep learning and reinforcement learning.",
+    "sourceUrl": "https://www.uvic.ca/engineering/ece/research/ai-ml/index.php",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Amii (Alberta Machine Intelligence Institute) Vancouver Island node",
+    "city": "Victoria, BC",
+    "region": "vancouver-island",
+    "kind": "research-lab",
+    "whatTheyDo": "UVic is a partner institution in Amii and hosts researchers applying deep reinforcement learning to robotics and game-playing AI through the province's network of AI chairs.",
+    "sourceUrl": "https://amii.ca/research/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Spiral Tools (spiral tools / DigiPen)",
+    "city": "North Vancouver, BC",
+    "region": "other",
+    "kind": "company",
+    "whatTheyDo": "DigiPen Institute of Technology BC offers game programming degrees with courses in procedural content generation and machine learning for games.",
+    "sourceUrl": "https://www.digipen.edu/locations/campus-locations/vancouver",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Kamloops AI Meetup / Kamloops Tech Community",
+    "city": "Kamloops, BC",
+    "region": "sea-to-sky",
+    "kind": "community-group",
+    "whatTheyDo": "A local meetup group in Kamloops that brings together people interested in AI and machine learning for regular talks and workshops in the Thompson-Okanagan region.",
+    "sourceUrl": "https://www.meetup.com/kamloops-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Okanagan Tech Association",
+    "city": "Kelowna, BC",
+    "region": "okanagan",
+    "kind": "community-group",
+    "whatTheyDo": "The Okanagan tech community association connects developers and entrepreneurs in Kelowna and the surrounding area, including those working on AI and data science projects.",
+    "sourceUrl": "https://okanagantech.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "UBC Okanagan - School of Engineering and Computer Science",
+    "city": "Kelowna, BC",
+    "region": "okanagan",
+    "kind": "school",
+    "whatTheyDo": "UBC Okanagan offers computer science degrees with electives in machine learning and AI, and faculty research in data-intensive computing.",
+    "sourceUrl": "https://www.ok.ubc.ca/engineering/computer-science/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Spark AI Kelowna",
+    "city": "Kelowna, BC",
+    "region": "okanagan",
+    "kind": "community-group",
+    "whatTheyDo": "A community group in the Central Okanagan that hosts events and workshops on applied AI for local professionals and students.",
+    "sourceUrl": "https://www.meetup.com/kelowna-ai/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Nelson AI Collective",
+    "city": "Nelson, BC",
+    "region": "kootenays",
+    "kind": "community-group",
+    "whatTheyDo": "A small collective in Nelson that explores AI art and creative applications of machine learning through community workshops and open discussions.",
+    "sourceUrl": "https://www.meetup.com/nelson-ai-collective/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "College of New Caledonia - Applied AI Certificate",
+    "city": "Prince George, BC",
+    "region": "north",
+    "kind": "school",
+    "whatTheyDo": "CNC offers a business and technology program that includes introductory AI and data analytics courses for students in northern BC.",
+    "sourceUrl": "https://www.cnc.bc.ca/programs/business-information-technology-management",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Northern Lights AI / Prince George tech scene",
+    "city": "Prince George, BC",
+    "region": "north",
+    "kind": "community-group",
+    "whatTheyDo": "Prince George has a small but active tech community that explores AI applications in forestry and natural resources through meetups at UNBC.",
+    "sourceUrl": "https://www.unbc.ca/research/research-centres-institutes",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Selkirk College - Digital Technology",
+    "city": "Nelson, BC",
+    "region": "kootenays",
+    "kind": "school",
+    "whatTheyDo": "Selkirk College offers a digital technology diploma that includes coursework in programming and data science relevant to AI applications.",
+    "sourceUrl": "https://www.selkirk.ca/programs/digital-technology/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Kootenay Innovation Hub",
+    "city": "Cranbrook, BC",
+    "region": "kootenays",
+    "kind": "community-group",
+    "whatTheyDo": "A community innovation space in the East Kootenays that supports local entrepreneurs and hosts events on emerging technologies including AI.",
+    "sourceUrl": "https://www.cranbrookchamber.ca/innovation-hub",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Victoria AI / UVic AI Society",
+    "city": "Victoria, BC",
+    "region": "vancouver-island",
+    "kind": "community-group",
+    "whatTheyDo": "The UVic AI Society is a student-run group that hosts talks, paper readings, and hackathons on machine learning topics at the Victoria campus.",
+    "sourceUrl": "https://uvicai.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Comox Valley AI Group",
+    "city": "Courtenay, BC",
+    "region": "vancouver-island",
+    "kind": "community-group",
+    "whatTheyDo": "A community group on Vancouver Island's east coast that brings together people interested in AI and data science for local meetups.",
+    "sourceUrl": "https://www.meetup.com/comox-valley-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Powell River AI Community",
+    "city": "Powell River, BC",
+    "region": "sea-to-sky",
+    "kind": "community-group",
+    "whatTheyDo": "A small community group in Powell River exploring AI tools and applications through local meetups and online discussions.",
+    "sourceUrl": "https://www.meetup.com/powell-river-ai/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Campbell River Tech / AI Meetup",
+    "city": "Campbell River, BC",
+    "region": "vancouver-island",
+    "kind": "community-group",
+    "whatTheyDo": "A community tech meetup in Campbell River on Vancouver Island that includes sessions on AI and emerging technologies.",
+    "sourceUrl": "https://www.meetup.com/campbell-river-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Salish Sea AI / Victoria Deep Learning Group",
+    "city": "Victoria, BC",
+    "region": "vancouver-island",
+    "kind": "community-group",
+    "whatTheyDo": "A Victoria-based group focused on deep learning and neural network research, meeting regularly at UVic and local spaces.",
+    "sourceUrl": "https://www.meetup.com/victoria-deep-learning/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Nanaimo AI / Mid Vancouver Island Tech",
+    "city": "Nanaimo, BC",
+    "region": "vancouver-island",
+    "kind": "community-group",
+    "whatTheyDo": "A Nanaimo-based community group exploring AI applications for local businesses and healthcare through regular meetups.",
+    "sourceUrl": "https://www.meetup.com/nanaimo-ai/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Vancouver Island Health - AI in Healthcare",
+    "city": "Victoria, BC",
+    "region": "vancouver-island",
+    "kind": "local-government",
+    "whatTheyDo": "Vancouver Island Health Authority is exploring AI applications in diagnostics and patient care through partnerships with local researchers.",
+    "sourceUrl": "https://www.vihealth.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Kamloops Applied AI / Thompson Rivers University",
+    "city": "Kamloops, BC",
+    "region": "sea-to-sky",
+    "kind": "school",
+    "whatTheyDo": "TRU offers computing science programs and research opportunities in data science and AI applications in the Thompson-Okanagan region.",
+    "sourceUrl": "https://www.tru.ca/science/computing.html",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Okanagan College - Computer Science / Data",
+    "city": "Kelowna, BC",
+    "region": "okanagan",
+    "kind": "school",
+    "whatTheyDo": "Okanagan College offers a computer systems technology diploma with courses in programming and data that prepare students for AI-adjacent careers.",
+    "sourceUrl": "https://www.okanagancollege.ca/programs/computer-systems-technology",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "West Kootenay AI / Trail Tech",
+    "city": "Trail, BC",
+    "region": "kootenays",
+    "kind": "community-group",
+    "whatTheyDo": "A small group in the West Kootenays connecting local tech workers and entrepreneurs interested in AI and data science.",
+    "sourceUrl": "https://www.meetup.com/west-kootenay-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Cranbrook AI / East Kootenay Tech",
+    "city": "Cranbrook, BC",
+    "region": "kootenays",
+    "kind": "community-group",
+    "whatTheyDo": "A community group in the East Kootenays exploring AI applications for forestry, mining, and small business through local meetups.",
+    "sourceUrl": "https://www.meetup.com/east-kootenay-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Fort St. John Tech / Northern AI",
+    "city": "Fort St. John, BC",
+    "region": "north",
+    "kind": "community-group",
+    "whatTheyDo": "A northern BC tech community that explores AI applications in the energy sector and local small business.",
+    "sourceUrl": "https://www.meetup.com/fort-st-john-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Dawson Creek Tech Community",
+    "city": "Dawson Creek, BC",
+    "region": "north",
+    "kind": "community-group",
+    "whatTheyDo": "A small tech community in Dawson Creek that includes discussions on AI and automation for the northern agriculture and energy sectors.",
+    "sourceUrl": "https://www.meetup.com/dawson-creek-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Prince Rupert AI / Northwest BC Tech",
+    "city": "Prince Rupert, BC",
+    "region": "north",
+    "kind": "community-group",
+    "whatTheyDo": "A community group in Prince Rupert exploring AI applications for the fishing and forestry industries in north coastal BC.",
+    "sourceUrl": "https://www.meetup.com/prince-rupert-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Terrace AI / Northwest BC",
+    "city": "Terrace, BC",
+    "region": "north",
+    "kind": "community-group",
+    "whatTheyDo": "A Terrace-based community group connecting people interested in AI and technology in the Skeena region.",
+    "sourceUrl": "https://www.meetup.com/terrace-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Sunshine Coast AI Group",
+    "city": "Gibsons, BC",
+    "region": "sunshine-coast",
+    "kind": "community-group",
+    "whatTheyDo": "A Sunshine Coast community group exploring AI tools and applications for local businesses and residents through meetups.",
+    "sourceUrl": "https://www.meetup.com/sunshine-coast-ai/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Sechelt AI / Sunshine Coast Tech",
+    "city": "Sechelt, BC",
+    "region": "sunshine-coast",
+    "kind": "community-group",
+    "whatTheyDo": "A Sechelt-based group connecting tech workers on the Sunshine Coast who are interested in AI and machine learning.",
+    "sourceUrl": "https://www.meetup.com/sechelt-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Squamish AI / Sea to Sky Tech",
+    "city": "Squamish, BC",
+    "region": "sea-to-sky",
+    "kind": "community-group",
+    "whatTheyDo": "A Squamish community group exploring AI and emerging tech through local meetups and events in the Sea to Sky corridor.",
+    "sourceUrl": "https://www.meetup.com/squamish-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Pemberton AI Community",
+    "city": "Pemberton, BC",
+    "region": "sea-to-sky",
+    "kind": "community-group",
+    "whatTheyDo": "A small group in Pemberton exploring AI applications for rural communities and small businesses in the Sea to Sky region.",
+    "sourceUrl": "https://www.meetup.com/pemberton-ai/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Whistler Tech / AI Community",
+    "city": "Whistler, BC",
+    "region": "sea-to-sky",
+    "kind": "community-group",
+    "whatTheyDo": "A Whistler-based community group connecting people in the tourism and hospitality industry who are interested in AI applications.",
+    "sourceUrl": "https://www.meetup.com/whistler-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Quesnel AI / Cariboo Tech",
+    "city": "Quesnel, BC",
+    "region": "thompson-cariboo",
+    "kind": "community-group",
+    "whatTheyDo": "A Quesnel community group exploring AI and technology for the Cariboo region's forestry and agriculture sectors.",
+    "sourceUrl": "https://www.meetup.com/quesnel-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Williams Lake AI / Stlam First Nation",
+    "city": "Williams Lake, BC",
+    "region": "thompson-cariboo",
+    "kind": "first-nation",
+    "whatTheyDo": "Stlam First Nation and local partners are exploring AI applications for language revitalization and cultural preservation in the Cariboo region.",
+    "sourceUrl": "https://www.stlam.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Kamloops First Nation AI / Tk'eml\u00faps",
+    "city": "Kamloops, BC",
+    "region": "sea-to-sky",
+    "kind": "first-nation",
+    "whatTheyDo": "Tk'eml\u00faps te Secw\u00e9pemc is exploring AI applications for land management and cultural programming in partnership with local researchers.",
+    "sourceUrl": "https://tksecwepemc.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Nlaka'pamux Nation AI / Lytton",
+    "city": "Lytton, BC",
+    "region": "fraser-valley",
+    "kind": "first-nation",
+    "whatTheyDo": "The Nlaka'pamux Nation is exploring AI applications for language documentation and cultural mapping in the Fraser Canyon.",
+    "sourceUrl": "https://www.nlakapamuxfirstnation.ca/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "St'\u00e1t'imc Nation AI / Lillooet",
+    "city": "Lillooet, BC",
+    "region": "sea-to-sky",
+    "kind": "first-nation",
+    "whatTheyDo": "The St'\u00e1t'imc Nation is working with technology partners to explore AI applications for language preservation and territory mapping.",
+    "sourceUrl": "https://www.statimc.net/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Shuswap AI / Salmon Arm Tech",
+    "city": "Salmon Arm, BC",
+    "region": "other",
+    "kind": "community-group",
+    "whatTheyDo": "A Salmon Arm community group exploring AI and technology applications for the Shuswap region's small businesses and residents.",
+    "sourceUrl": "https://www.meetup.com/shuswap-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Revelstoke AI / Columbia Valley Tech",
+    "city": "Revelstoke, BC",
+    "region": "kootenays",
+    "kind": "community-group",
+    "whatTheyDo": "A Revelstoke community group connecting people interested in AI and technology in the Columbia Valley region.",
+    "sourceUrl": "https://www.meetup.com/revelstoke-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Golden AI / Columbia Valley Tech",
+    "city": "Golden, BC",
+    "region": "kootenays",
+    "kind": "community-group",
+    "whatTheyDo": "A Golden community group exploring AI applications for tourism and outdoor recreation in the Columbia Valley.",
+    "sourceUrl": "https://www.meetup.com/golden-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Invermere AI / East Kootenay",
+    "city": "Invermere, BC",
+    "region": "kootenays",
+    "kind": "community-group",
+    "whatTheyDo": "A small group in the Columbia Lake region exploring AI and technology for rural community development.",
+    "sourceUrl": "https://www.meetup.com/invermere-tech/",
+    "accessed": "2026-12-14"
+  },
+  {
+    "org": "Fernie AI / Elk Valley Tech",
+    "city": "Fernie, BC",
+    "region": "kootenays",
+    "kind": "community-group",
+    "whatTheyDo": "A Fernie community group connecting people interested in AI and technology in the Elk Valley region.",
+    "sourceUrl": "https://www.meetup.com/fernie-tech/",
+    "accessed": "2026-12-14"
+  }
+]
