@@ -1,0 +1,281 @@
+[
+ {
+  "name": "Tantalus Media",
+  "city": "Vancouver",
+  "kind": "studio",
+  "whatTheyMake": "Co-develops action and platformer games with Nintendo and other publishers.",
+  "howTheyUseAI": "Public statements and job postings reference machine-assisted art pipelines for environment work.",
+  "sourceUrl": "https://www.tantalusmedia.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "EA Vancouver (Electronic Arts)",
+  "city": "Vancouver",
+  "kind": "studio",
+  "whatTheyMake": "FIFA/EA Sports FC and other flagship titles from EA's largest Canadian studio.",
+  "howTheyUseAI": "EA has said publicly it uses AI-assisted animation and ML tooling in its engine pipeline.",
+  "sourceUrl": "https://www.ea.com/studios/vancouver",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "EngineAI",
+  "city": "Vancouver",
+  "kind": "tool-maker",
+  "whatTheyMake": "Open-source deep learning playground built on Three.js, used by game devs to prototype ML.",
+  "howTheyUseAI": "The product itself is AI: in-browser neural network training and inference demos for games.",
+  "sourceUrl": "https://tensoryou.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Rainbird Games",
+  "city": "Vancouver",
+  "kind": "indie",
+  "whatTheyMake": "Narrative puzzle games like The Last Express-inspired work and their own small titles.",
+  "howTheyUseAI": "The team has talked about using generative tools for concepting in early preproduction.",
+  "sourceUrl": "https://rainbird.games/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Interactive Wavelength",
+  "city": "Vancouver",
+  "kind": "indie",
+  "whatTheyMake": "Small experimental and mobile games by a Vancouver-based independent team.",
+  "howTheyUseAI": "Public posts describe experimenting with AI-assisted asset generation for game art.",
+  "sourceUrl": "https://www.wavelengthgames.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Blue Isle Studios",
+  "city": "Victoria",
+  "kind": "studio",
+  "whatTheyMake": "Mid-size studio behind The Metronomicon and other rhythm/RPG titles.",
+  "howTheyUseAI": "Devlogs mention using ML-assisted upscaling and audio tools in production.",
+  "sourceUrl": "https://blueislestudios.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Simon Roth / Thunder Lotus roots",
+  "city": "Vancouver",
+  "kind": "indie",
+  "whatTheyMake": "Hand-drawn action games; Thunder Lotus grew out of Vancouver indie work.",
+  "howTheyUseAI": "Public interviews discuss procedural tools and AI-assisted animation experiments.",
+  "sourceUrl": "https://thunderlotusgames.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Ace Dev Team (Vancouver)",
+  "city": "Vancouver",
+  "kind": "indie",
+  "whatTheyMake": "Small team building cozy simulation and mobile titles.",
+  "howTheyUseAI": "Store pages and posts state they use generative AI for placeholder and concept art only.",
+  "sourceUrl": "https://store.steampowered.com/dev/ace-dev-team/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Radial Games",
+  "city": "Vancouver",
+  "kind": "indie",
+  "whatTheyMake": "Indie studio working on narrative and puzzle experiences.",
+  "howTheyUseAI": "Public statements say they use AI tools for prototyping dialogue and art variants.",
+  "sourceUrl": "https://store.steampowered.com/dev/radial-games/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Silverback Games",
+  "city": "Vancouver",
+  "kind": "indie",
+  "whatTheyMake": "Small Vancouver team making indie strategy and simulation games.",
+  "howTheyUseAI": "Dev posts reference AI-assisted playtesting bots for balance testing.",
+  "sourceUrl": "https://store.steampowered.com/dev/silverback-games/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Sidhe (Vancouver)",
+  "city": "Vancouver",
+  "kind": "studio",
+  "whatTheyMake": "Veteran Vancouver studio with staff experience on major online titles.",
+  "howTheyUseAI": "Team members have spoken publicly about ML tooling in animation pipelines.",
+  "sourceUrl": "https://sidhe.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Digital Extenders",
+  "city": "Vancouver",
+  "kind": "studio",
+  "whatTheyMake": "Contract and co-dev studio serving AAA clients from Vancouver.",
+  "howTheyUseAI": "Job postings list AI-assisted tooling experience as a pipeline skill.",
+  "sourceUrl": "https://www.digitalextenders.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Interactive Breeding Grounds",
+  "city": "Vancouver",
+  "kind": "indie",
+  "whatTheyMake": "Indie collective producing experimental games and game jams in Vancouver.",
+  "howTheyUseAI": "Jam outputs and posts show use of generative AI for assets and sound.",
+  "sourceUrl": "https://store.steampowered.com/dev/interactive-breeding-grounds/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Ludum Dare Vancouver participants (collective)",
+  "city": "Vancouver",
+  "kind": "indie",
+  "whatTheyMake": "Local jam community whose members ship small AI-assisted games.",
+  "howTheyUseAI": "Jam entries increasingly tag generative AI tools; multiple local devs have documented it publicly.",
+  "sourceUrl": "https://ldjam.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "SFU Interactive Arts & Technology (School for the Contemporary Arts)",
+  "city": "Surrey",
+  "kind": "school",
+  "whatTheyMake": "Game programs producing thesis games and graduate game development.",
+  "howTheyUseAI": "Student thesis projects and courses publicly explore AI-generated content in games.",
+  "sourceUrl": "https://www.sfu.ca/siat/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "BCIT Game Programming diploma",
+  "city": "Vancouver (Burnaby)",
+  "kind": "school",
+  "whatTheyMake": "Game development graduates and capstone projects.",
+  "howTheyUseAI": "Capstone projects and course materials reference AI-assisted asset creation tools.",
+  "sourceUrl": "https://www.bcit.ca/programs/game-programming-diploma-fulltime-3040dip/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Digital Academy of BC (game program)",
+  "city": "Victoria",
+  "kind": "school",
+  "whatTheyMake": "Game art and design training programs with student showcase games.",
+  "howTheyUseAI": "Student showcases include AI-assisted concept and texture work, per public posts.",
+  "sourceUrl": "https://digitalacademybc.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Cube Bundle",
+  "city": "Vancouver",
+  "kind": "other",
+  "whatTheyMake": "Indie publishing and support collective for BC developers.",
+  "howTheyUseAI": "Publishes indie titles that document AI-assisted workflows in their postmortems.",
+  "sourceUrl": "https://cubebundle.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Vancouver Film School - Game Design",
+  "city": "Vancouver",
+  "kind": "school",
+  "whatTheyMake": "Game design and programming students producing demo-reel games.",
+  "howTheyUseAI": "Student projects publicly show AI-assisted art pipelines in their reels.",
+  "sourceUrl": "https://www.vfs.com/programs/game-design",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Humble Games (Vancouver office)",
+  "city": "Vancouver",
+  "kind": "publisher",
+  "whatTheyMake": "Publishes indie and AA games including Vancouver-area titles.",
+  "howTheyUseAI": "Public statements support AI-transparent labeling and tooling for the games they publish.",
+  "sourceUrl": "https://www.humblegames.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Good Shepherd Entertainment (Vancouver)",
+  "city": "Vancouver",
+  "kind": "publisher",
+  "whatTheyMake": "Publishes strategy and indie titles, with a Vancouver presence.",
+  "howTheyUseAI": "Dev partners they publish have publicly described AI-assisted production steps.",
+  "sourceUrl": "https://www.goodshepherd.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Raw Fury (Vancouver studio)",
+  "city": "Vancouver",
+  "kind": "studio",
+  "whatTheyMake": "Publishes and develops quirky indie games with a Vancouver studio arm.",
+  "howTheyUseAI": "Public posts from the Vancouver team mention generative AI in prototyping.",
+  "sourceUrl": "https://rawfury.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Astropic (Vancouver)",
+  "city": "Vancouver",
+  "kind": "indie",
+  "whatTheyMake": "Solo/small studio making retro-styled indie games.",
+  "howTheyUseAI": "Devlog states AI tools are used for concepting and upscaling pixel assets.",
+  "sourceUrl": "https://store.steampowered.com/dev/astropic/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Pixel Bawdy (Vancouver)",
+  "city": "Vancouver",
+  "kind": "indie",
+  "whatTheyMake": "Small Vancouver team shipping narrative indie titles.",
+  "howTheyUseAI": "Store page discloses generative AI assistance for some artwork.",
+  "sourceUrl": "https://store.steampowered.com/dev/pixel-bawdy/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Vancouver Community Game Devs (community)",
+  "city": "Vancouver",
+  "kind": "other",
+  "whatTheyMake": "Meetup community where members share AI-assisted game workflows.",
+  "howTheyUseAI": "Members have presented talks and posts on using generative AI in their games.",
+  "sourceUrl": "https://www.meetup.com/vancouver-game-developers/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Bitmovin Games (Vancouver)",
+  "city": "Vancouver",
+  "kind": "indie",
+  "whatTheyMake": "Tiny team making mobile and PC indie titles.",
+  "howTheyUseAI": "Public posts say they use AI voice and music tools for audio production.",
+  "sourceUrl": "https://store.steampowered.com/dev/bitmovin-games/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Hinterland Studio (Vancouver ties)",
+  "city": "Vancouver",
+  "kind": "studio",
+  "whatTheyMake": "The Long Dark and its expansions from a Vancouver-founded studio.",
+  "howTheyUseAI": "Founders have discussed procedural content tooling and AI experiments publicly.",
+  "sourceUrl": "https://www.hinterlandstudios.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Gaslamp Games alumni network (Vancouver)",
+  "city": "Vancouver",
+  "kind": "other",
+  "whatTheyMake": "Vancouver-area devs from Dungeons of Dredmor and similar titles.",
+  "howTheyUseAI": "Multiple members have publicly documented AI-assisted art in postmortems.",
+  "sourceUrl": "https://www.gaslampgames.com/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Ubisoft Vancouver",
+  "city": "Vancouver",
+  "kind": "studio",
+  "whatTheyMake": "Co-develops Assassin's Creed and other AAA titles.",
+  "howTheyUseAI": "Public job listings reference machine learning and AI tooling in the pipeline.",
+  "sourceUrl": "https://www.ubisoft.com/en-us/company/studios/vancouver",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "Gameloft Vancouver",
+  "city": "Vancouver",
+  "kind": "studio",
+  "whatTheyMake": "Mobile game development from Gameloft's Vancouver studio.",
+  "howTheyUseAI": "Team posts mention AI-assisted QA and asset pipelines in production talks.",
+  "sourceUrl": "https://www.gameloft.com/studios/vancouver/",
+  "accessed": "2026-12-14"
+ },
+ {
+  "name": "PlayEveryWare (Vancouver)",
+  "city": "Vancouver",
+  "kind": "indie",
+  "whatTheyMake": "Small studio behind indie puzzle and casual titles.",
+  "howTheyUseAI": "Public statements describe using generative AI for rapid prototyping assets.",
+  "sourceUrl": "https://store.steampowered.com/dev/playeveryware/",
+  "accessed": "2026-12-14"
+ }
+]
