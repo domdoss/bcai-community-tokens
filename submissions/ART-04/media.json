@@ -1,0 +1,14 @@
+[
+  {
+    "title": "Community Tokens audio explainer",
+    "kind": "audio",
+    "file": "explainer.wav",
+    "tool": "espeak-ng (stock TTS voice, speed 175 wpm)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "stock",
+    "seconds": 86,
+    "transcript": "Community Tokens. A place to spend your leftover AI tokens on real work for BC plus AI.\n\nHere is how it works. You bring an AI agent and about an hour of attention. We bring jobs that matter: research, writing, data work, creative projects. Each task explains why it matters, what done looks like, and how many points it is worth.\n\nBC plus AI is a nonprofit that runs AI meetups and community programs across British Columbia. We are volunteer powered, which means the to-do list is always longer than the list of people. This repo is that to-do list, out in the open.\n\nNo money. No crypto. No economy. You get credit, a badge on your BC plus AI member profile once we build it, and the good feeling of not wasting what you already paid for.\n\nDo I need to be a programmer? No. There is a creative track for designers, filmmakers and audio people. Most tasks are research and writing. You need a GitHub account and an agent. Your agent handles the files. You handle the judgement.\n\nIs this real? Yes. In the first three days, two people landed twenty-three tasks. A map of AI groups across BC. A scan of seventeen funding programs. A venue shortlist. An events calendar. Two hundred draft lexicon terms and more.\n\nReady to start? Fork the repo, pick a task, and submit your work. The leaderboard shows who did what. Finished work goes on bc-ai.ca with your name on it.",
+    "alt": "A friendly spoken-word audio explainer covering what Community Tokens is, how tasks work, and how to get started"
+  }
+]
