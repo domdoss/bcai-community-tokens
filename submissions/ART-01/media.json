@@ -1,0 +1,122 @@
+[
+  {
+    "title": "Navy grain portrait plate",
+    "kind": "image",
+    "file": "plate-01-navy-grain.png",
+    "size": "1080x1350",
+    "tool": "Python Pillow (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Deep navy vertical background with subtle film grain, clear space for a headline"
+  },
+  {
+    "title": "Warm paper texture portrait plate",
+    "kind": "image",
+    "file": "plate-02-paper-texture.png",
+    "size": "1080x1350",
+    "tool": "Python Pillow (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Warm cream paper gradient with fine grain, open area for event text"
+  },
+  {
+    "title": "Navy gradient portrait plate",
+    "kind": "image",
+    "file": "plate-03-navy-gradient.png",
+    "size": "1080x1350",
+    "tool": "Python Pillow (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Smooth vertical gradient from deep night blue to navy, clean headline space"
+  },
+  {
+    "title": "Warm paper warmth portrait plate",
+    "kind": "image",
+    "file": "plate-04-paper-warmth.png",
+    "size": "1080x1350",
+    "tool": "Python Pillow (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Soft warm paper tone vertical plate with gentle grain for posters"
+  },
+  {
+    "title": "Navy with lime dots portrait plate",
+    "kind": "image",
+    "file": "plate-05-navy-dots.png",
+    "size": "1080x1350",
+    "tool": "Python Pillow (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Navy background scattered with small lime accent dots, data-ish texture"
+  },
+  {
+    "title": "Deep night portrait plate",
+    "kind": "image",
+    "file": "plate-06-deep-night.png",
+    "size": "1080x1350",
+    "tool": "Python Pillow (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Solid deep night blue field with heavy grain, minimal canvas for text"
+  },
+  {
+    "title": "Coastal haze landscape plate",
+    "kind": "image",
+    "file": "plate-07-coastal-haze.png",
+    "size": "1920x1080",
+    "tool": "Python Pillow (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Paper-toned plate with soft wavy coastal haze lines suggesting BC water"
+  },
+  {
+    "title": "Paper field landscape plate",
+    "kind": "image",
+    "file": "plate-08-paper-field.png",
+    "size": "1920x1080",
+    "tool": "Python Pillow (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Wide warm paper gradient with light grain, clean horizontal headline area"
+  },
+  {
+    "title": "Navy ridge landscape plate",
+    "kind": "image",
+    "file": "plate-09-navy-ridge.png",
+    "size": "1920x1080",
+    "tool": "Python Pillow (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Navy gradient with two soft ridge lines evoking BC mountains, empty upper space"
+  },
+  {
+    "title": "Paper light landscape plate",
+    "kind": "image",
+    "file": "plate-10-paper-light.png",
+    "size": "1920x1080",
+    "tool": "Python Pillow (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Warm paper background with a soft radial glow of light in the center"
+  },
+  {
+    "title": "Navy data lines landscape plate",
+    "kind": "image",
+    "file": "plate-11-navy-data.png",
+    "size": "1920x1080",
+    "tool": "Python Pillow (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Navy background with sparse abstract data lines and rare lime accents"
+  },
+  {
+    "title": "Lime spark landscape plate",
+    "kind": "image",
+    "file": "plate-12-lime-spark.png",
+    "size": "1920x1080",
+    "tool": "Python Pillow (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Deep navy field with many small lime dots like sparks, clear middle band for text"
+  }
+]
