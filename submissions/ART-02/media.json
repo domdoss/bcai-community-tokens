@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Vancouver AI meetup poster February 2024 promo",
+    "kind": "video",
+    "file": "promo-2024-02.mp4",
+    "size": "1080x1920",
+    "seconds": 15,
+    "tool": "ffmpeg (zoompan motion + end card)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "captions": "no speech; motion promo from poster artwork",
+    "alt": "Fifteen second vertical promo: slow zoom and drift on the real Vancouver AI meetup poster, ending on a plain card reading vancouver ai · bc-ai.ca",
+    "sources": [
+      "https://pub-163cd0d1569e46f48b869a9070f97d71.r2.dev/events/vancouver-ai-meetup-2024-02/large/e5972793df37.webp"
+    ]
+  },
+  {
+    "title": "Vancouver AI meetup poster May 2024 promo",
+    "kind": "video",
+    "file": "promo-2024-05.mp4",
+    "size": "1080x1920",
+    "seconds": 15,
+    "tool": "ffmpeg (zoompan motion + end card)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "captions": "no speech; motion promo from poster artwork",
+    "alt": "Fifteen second vertical promo: slow zoom and drift on the real Vancouver AI meetup poster, ending on a plain card reading vancouver ai · bc-ai.ca",
+    "sources": [
+      "https://pub-163cd0d1569e46f48b869a9070f97d71.r2.dev/events/vancouver-ai-meetup-2024-05/large/76675af86dcb.webp"
+    ]
+  },
+  {
+    "title": "Vancouver AI meetup poster August 2025 promo",
+    "kind": "video",
+    "file": "promo-2025-08.mp4",
+    "size": "1080x1920",
+    "seconds": 15,
+    "tool": "ffmpeg (zoompan motion + end card)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "captions": "no speech; motion promo from poster artwork",
+    "alt": "Fifteen second vertical promo: slow zoom and drift on the real Vancouver AI meetup poster, ending on a plain card reading vancouver ai · bc-ai.ca",
+    "sources": [
+      "https://pub-163cd0d1569e46f48b869a9070f97d71.r2.dev/events/vancouver-ai-meetup-2025-08/large/b8327f889ed8.webp"
+    ]
+  }
+]
