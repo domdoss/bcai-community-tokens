@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Welcome bumper",
+    "kind": "video",
+    "file": "welcome.mp4",
+    "size": "1920x1080",
+    "seconds": 6,
+    "tool": "ffmpeg drawtext (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "captions": "no speech"
+  },
+  {
+    "title": "Phones down, film up bumper",
+    "kind": "video",
+    "file": "phones-down-film-up.mp4",
+    "size": "1920x1080",
+    "seconds": 8,
+    "tool": "ffmpeg drawtext (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "captions": "no speech"
+  },
+  {
+    "title": "Thanks for coming bumper",
+    "kind": "video",
+    "file": "thanks-for-coming.mp4",
+    "size": "1920x1080",
+    "seconds": 7,
+    "tool": "ffmpeg drawtext (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "captions": "no speech"
+  }
+]
