@@ -1,0 +1,222 @@
+[
+  {
+    "term": "Artificial intelligence",
+    "title": "Artificial intelligence: a rising spark over the coast",
+    "kind": "image",
+    "file": "artificial-intelligence.png",
+    "size": "1200x1200",
+    "alt": "A lime circle with radiating rays rises above layered navy coastline bands, suggesting a new kind of intelligence coming up over the horizon.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "AI system",
+    "title": "AI system: interlocking rings with shared centers",
+    "kind": "image",
+    "file": "ai-system.png",
+    "size": "1200x1200",
+    "alt": "Four overlapping steel-blue rings on deep navy, each centered on a small lime dot, showing separate parts working together as one system.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Algorithm",
+    "title": "Algorithm: a stepped path with decision points",
+    "kind": "image",
+    "file": "algorithm.png",
+    "size": "1200x1200",
+    "alt": "A staircase of navy steps climbs across a warm paper background, with small diamond decision shapes between them and the final step in lime.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Model",
+    "title": "Model: layered strata seen in cross section",
+    "kind": "image",
+    "file": "model.png",
+    "size": "1200x1200",
+    "alt": "Four nested rounded slabs from navy to lime stack on a paper background, like learned structure revealed in cross section.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Data",
+    "title": "Data: a grid of records with two marked points",
+    "kind": "image",
+    "file": "data.png",
+    "size": "1200x1200",
+    "alt": "A loose grid of steel-blue dots on navy, with two larger lime dots standing out among the rest, like raw records waiting to mean something.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Training",
+    "title": "Training: rising bars toward a dashed target line",
+    "kind": "image",
+    "file": "training.png",
+    "size": "1200x1200",
+    "alt": "Five ascending bars on paper, four in navy and the tallest in lime, with a dashed lime target line above them showing practice raising the ceiling.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Inference",
+    "title": "Inference: one beam split through an aperture",
+    "kind": "image",
+    "file": "inference.png",
+    "size": "1200x1200",
+    "alt": "A single lime beam enters a steel triangle outline on navy and exits as two diverging rays, showing what was learned being applied to answer.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Prediction",
+    "title": "Prediction: a dotted arc landing on a marker",
+    "kind": "image",
+    "file": "prediction.png",
+    "size": "1200x1200",
+    "alt": "A curved trail of navy dots arcs across paper and lands on a lime circle ringed in steel, showing where things are headed next.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Automation",
+    "title": "Automation: a circular loop of arrows",
+    "kind": "image",
+    "file": "automation.png",
+    "size": "1200x1200",
+    "alt": "Four curved arrow segments form a closed loop on navy, one segment highlighted in lime, showing work that repeats itself without hands.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Machine learning",
+    "title": "Machine learning: scattered points with a fitting curve",
+    "kind": "image",
+    "file": "machine-learning.png",
+    "size": "1200x1200",
+    "alt": "Navy dots scatter across a paper background while one smooth lime curve threads through them, showing a pattern found in examples.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Deep learning",
+    "title": "Deep learning: five stacked layers of nodes",
+    "kind": "image",
+    "file": "deep-learning.png",
+    "size": "1200x1200",
+    "alt": "Five columns of connected nodes on navy widen and narrow like a layered network, with the final column of larger dots in lime.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Neural network",
+    "title": "Neural network: a mesh of connected nodes",
+    "kind": "image",
+    "file": "neural-network.png",
+    "size": "1200x1200",
+    "alt": "Twenty-two navy and lime dots join into a fine steel-blue mesh on paper, showing connections doing the thinking.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Supervised learning",
+    "title": "Supervised learning: two streams meeting on a bridge of dots",
+    "kind": "image",
+    "file": "supervised-learning.png",
+    "size": "1200x1200",
+    "alt": "Two steel curves converge from opposite sides toward a straight lime line of dots on navy, showing examples with answers guiding practice.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Unsupervised learning",
+    "title": "Unsupervised learning: loose points settling into clusters",
+    "kind": "image",
+    "file": "unsupervised-learning.png",
+    "size": "1200x1200",
+    "alt": "Three groups of navy dots cluster on paper, each ringed by a thin lime circle, with a few strays between them showing structure found without labels.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Reinforcement learning",
+    "title": "Reinforcement learning: a ladder of steps to a star",
+    "kind": "image",
+    "file": "reinforcement-learning.png",
+    "size": "1200x1200",
+    "alt": "A staircase of steel steps climbs across navy toward a lime star at the top, showing learning by what pays off.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Classification",
+    "title": "Classification: dots sorted into three bins",
+    "kind": "image",
+    "file": "classification.png",
+    "size": "1200x1200",
+    "alt": "Three rounded bins outlined in navy, steel and lime sit on paper, each holding six matching dots, showing every example landing in its kind.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Regression",
+    "title": "Regression: a trend line through scattered points",
+    "kind": "image",
+    "file": "regression.png",
+    "size": "1200x1200",
+    "alt": "Thirty steel dots scatter across navy around one rising lime line, showing the straight story through noisy points.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Computer vision",
+    "title": "Computer vision: a scan grid over an abstract landscape",
+    "kind": "image",
+    "file": "computer-vision.png",
+    "size": "1200x1200",
+    "alt": "A navy scan grid covers rolling steel hills on paper, with lime corner brackets marking a detection box in the middle.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "Natural language processing",
+    "title": "Natural language processing: two overlapping speech shapes",
+    "kind": "image",
+    "file": "natural-language-processing.png",
+    "size": "1200x1200",
+    "alt": "A steel speech bubble and a lime one overlap on navy, the top filled with paper-colored word bars, showing language turned into structure without any letters.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  },
+  {
+    "term": "AI product",
+    "title": "AI product: a simple built object ready to use",
+    "kind": "image",
+    "file": "ai-product.png",
+    "size": "1200x1200",
+    "alt": "A rounded navy device with a paper screen and a lime center dot sits on warm paper, control dots below, showing the idea shipped as something people use.",
+    "tool": "Python PIL (procedural)",
+    "license": "CC BY 4.0",
+    "people": "none"
+  }
+]
