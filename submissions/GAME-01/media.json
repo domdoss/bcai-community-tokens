@@ -1,0 +1,82 @@
+[
+  {
+    "title": "Scene 01 false creek aerial",
+    "kind": "image",
+    "file": "scene-01-false-creek-aerial.png",
+    "size": "1920x1080",
+    "tool": "Python Pillow (procedural isometric renderer, geometry placed from real Vancouver coordinates)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Isometric night view of Vancouver: downtown grid on the False Creek peninsula, Stanley Park forest to the west, North Shore mountains with snow caps across the water, deep navy sky with a clear area for a headline"
+  },
+  {
+    "title": "Scene 02 gastown night",
+    "kind": "image",
+    "file": "scene-02-gastown-night.png",
+    "size": "1920x1080",
+    "tool": "Python Pillow (procedural isometric renderer, geometry placed from real Vancouver coordinates)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Isometric night scene of Gastown: cobblestone streets, brick warehouse row along Water Street, the amber-lit Steam Clock at the centre and the taller H.M.S. Vancouver clock tower with a paper-white clock face, gas lamps glowing"
+  },
+  {
+    "title": "Scene 03 seawall stanley park",
+    "kind": "image",
+    "file": "scene-03-seawall-stanley-park.png",
+    "size": "1920x1080",
+    "tool": "Python Pillow (procedural isometric renderer, geometry placed from real Vancouver coordinates)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Isometric night view along the Stanley Park seawall: a mint path with amber lamps hugging dark water, dense conifers behind, downtown towers and North Shore mountains across False Creek"
+  },
+  {
+    "title": "Scene 04 north shore mountains",
+    "kind": "image",
+    "file": "scene-04-north-shore-mountains.png",
+    "size": "1920x1080",
+    "tool": "Python Pillow (procedural isometric renderer, geometry placed from real Vancouver coordinates)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Isometric night scene of the North Shore mountains rising over the Vancouver city grid, snow streaks on the ridge, a lime trail switchbacking up the slope toward the lit blocks below"
+  },
+  {
+    "title": "Scene 05 false creek portrait",
+    "kind": "image",
+    "file": "scene-05-false-creek-portrait.png",
+    "size": "1080x1350",
+    "tool": "Python Pillow (procedural isometric renderer, geometry placed from real Vancouver coordinates)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Vertical isometric night scene of False Creek for Canada Day: white triangular sails on dark water, a mint seawall ribbon in front, lime and mint fireworks bursting over the creek with clear sky space for a headline"
+  },
+  {
+    "title": "Scene 06 canada line portrait",
+    "kind": "image",
+    "file": "scene-06-canada-line-portrait.png",
+    "size": "1080x1350",
+    "tool": "Python Pillow (procedural isometric renderer, geometry placed from real Vancouver coordinates)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Vertical isometric night scene of the Canada Line: three lime-lit train cars riding a mint elevated guideway on pylons above the downtown building grid, mountains faint behind"
+  },
+  {
+    "title": "Scene 07 forest boardwalk portrait",
+    "kind": "image",
+    "file": "scene-07-forest-boardwalk-portrait.png",
+    "size": "1080x1350",
+    "tool": "Python Pillow (procedural isometric renderer, geometry placed from real Vancouver coordinates)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Vertical isometric night scene inside Stanley Park: a pale boardwalk ribbon winding through dense conifers, amber city lights glowing through the trees on the far shore"
+  },
+  {
+    "title": "Scene 08 downtown peninsula portrait",
+    "kind": "image",
+    "file": "scene-08-downtown-peninsula-portrait.png",
+    "size": "1080x1350",
+    "tool": "Python Pillow (procedural isometric renderer, geometry placed from real Vancouver coordinates)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "alt": "Vertical isometric aerial game view of Vancouver: the downtown peninsula wedge with its tallest towers at the centre and a lime beacon, False Creek water around it, Stanley Park green to the west, North Shore ridge across the inlet"
+  }
+]
