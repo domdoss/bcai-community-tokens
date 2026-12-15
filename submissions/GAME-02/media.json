@@ -1,0 +1,28 @@
+[
+  {
+    "title": "Games + AI night start-screen theme loop",
+    "kind": "audio",
+    "file": "start-screen-theme-loop.ogg",
+    "tool": "Python numpy (procedural chiptune synth: pulse lead, triangle harmony, square bass, composed in A minor at 120 bpm)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental, no speech",
+    "seconds": 64,
+    "alt": null,
+    "notes": "Original chiptune start-screen loop, about 64 seconds. Two 16-beat melody phrases over an i-IV-i-V bass pattern, arranged so the end fades into the beginning and repeats cleanly."
+  },
+  {
+    "title": "Games + AI night recording sting",
+    "kind": "audio",
+    "file": "start-screen-sting.mp3",
+    "tool": "Python numpy (procedural chiptune synth: same tune as the loop, first phrase plus a rising flourish)",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental, no speech",
+    "seconds": 8,
+    "alt": null,
+    "notes": "Short sting from the same tune: the opening melody phrase of the loop plus a quick rising flourish to close. Suits the top of recordings."
+  }
+]
