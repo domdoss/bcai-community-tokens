@@ -1,0 +1,62 @@
+[
+  {
+    "title": "Intro A - signature motif (8s)",
+    "kind": "audio",
+    "file": "intro-a.mp3",
+    "seconds": 8,
+    "tool": "Python numpy (procedural synthesis), encoded with ffmpeg libmp3lame",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental: rising D major pentatonic kalimba-style pluck motif over a warm pad and gentle ocean-noise wash, ending on an open fifth",
+    "alt": "Podcast intro sting A, 8 seconds"
+  },
+  {
+    "title": "Intro B - syncopated hook (7s)",
+    "kind": "audio",
+    "file": "intro-b.mp3",
+    "seconds": 7,
+    "tool": "Python numpy (procedural synthesis), encoded with ffmpeg libmp3lame",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental: shorter syncopated pentatonic hook in the same family as intro A, warm plucks and soft surf bed",
+    "alt": "Podcast intro sting B, 7 seconds"
+  },
+  {
+    "title": "Outro A - full family statement (12s)",
+    "kind": "audio",
+    "file": "outro-a.mp3",
+    "seconds": 12,
+    "tool": "Python numpy (procedural synthesis), encoded with ffmpeg libmp3lame",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental: the full pentatonic motif played out and resolving down to a warm D, same timbre family as the intros",
+    "alt": "Podcast outro sting A, 12 seconds"
+  },
+  {
+    "title": "Outro B - sparse farewell (9s)",
+    "kind": "audio",
+    "file": "outro-b.mp3",
+    "seconds": 9,
+    "tool": "Python numpy (procedural synthesis), encoded with ffmpeg libmp3lame",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental: sparse two-cadence farewell using the same pluck voice and bed as the rest of the family",
+    "alt": "Podcast outro sting B, 9 seconds"
+  },
+  {
+    "title": "Bed - seamless loop (60s)",
+    "kind": "audio",
+    "file": "bed-loop.mp3",
+    "seconds": 60,
+    "tool": "Python numpy (procedural synthesis), encoded with ffmpeg libmp3lame",
+    "license": "CC BY 4.0",
+    "people": "none",
+    "voice": "none",
+    "transcript": "instrumental: 60 second seamless loop, slow pentatonic drift over the same pad chords and ocean wash, head crossfaded into tail for a clean loop point",
+    "alt": "Background bed for videos, loops seamlessly"
+  }
+]
