@@ -1,0 +1,142 @@
+[
+  {
+    "title": "AI VFX Filmmaking",
+    "kind": "image",
+    "file": "thumb-V8oyXqBAuuc.png",
+    "size": "1280x720",
+    "videoId": "V8oyXqBAuuc",
+    "alt": "A real frame of speaker Kevin Friel from a Vancouver AI talk on AI visual effects filmmaking, with a navy title band reading AI VFX Filmmaking and a lime BC + AI mark.",
+    "tool": "Python Pillow (frame composite: real YouTube frame plus navy title band)",
+    "license": "CC BY 4.0",
+    "people": "real-photo-untouched",
+    "sources": [
+      "https://www.youtube.com/watch?v=V8oyXqBAuuc"
+    ]
+  },
+  {
+    "title": "Making Music with AI",
+    "kind": "image",
+    "file": "thumb-QpFCGBJ5Jbs.png",
+    "size": "1280x720",
+    "videoId": "QpFCGBJ5Jbs",
+    "alt": "A real frame of speaker Philippe Pasquier from a Vancouver AI talk on making music with AI, with a navy title band reading Making Music with AI and a lime BC + AI mark.",
+    "tool": "Python Pillow (frame composite: real YouTube frame plus navy title band)",
+    "license": "CC BY 4.0",
+    "people": "real-photo-untouched",
+    "sources": [
+      "https://www.youtube.com/watch?v=QpFCGBJ5Jbs"
+    ]
+  },
+  {
+    "title": "Indigenous Wisdom and AI",
+    "kind": "image",
+    "file": "thumb-mVVmf0_zfEc.png",
+    "size": "1280x720",
+    "videoId": "mVVmf0_zfEc",
+    "alt": "A real frame from a Vancouver AI talk on the Indigenous wisdom behind AI, with a navy title band reading Indigenous Wisdom and AI and a lime BC + AI mark.",
+    "tool": "Python Pillow (frame composite: real YouTube frame plus navy title band)",
+    "license": "CC BY 4.0",
+    "people": "real-photo-untouched",
+    "sources": [
+      "https://www.youtube.com/watch?v=mVVmf0_zfEc"
+    ]
+  },
+  {
+    "title": "Grassroots AI Community",
+    "kind": "image",
+    "file": "thumb-dE8HdDaVvAM.png",
+    "size": "1280x720",
+    "videoId": "dE8HdDaVvAM",
+    "alt": "A real frame of a speaker from a Vancouver AI talk on grassroots AI values and building an AI learning community, with a navy title band reading Grassroots AI Community.",
+    "tool": "Python Pillow (frame composite: real YouTube frame plus navy title band)",
+    "license": "CC BY 4.0",
+    "people": "real-photo-untouched",
+    "sources": [
+      "https://www.youtube.com/watch?v=dE8HdDaVvAM"
+    ]
+  },
+  {
+    "title": "The AI Community",
+    "kind": "image",
+    "file": "thumb-kXsheUv7YC4.png",
+    "size": "1280x720",
+    "videoId": "kXsheUv7YC4",
+    "alt": "A real frame of a speaker from a Vancouver AI talk about the community, with a navy title band reading The AI Community and a lime BC + AI mark.",
+    "tool": "Python Pillow (frame composite: real YouTube frame plus navy title band)",
+    "license": "CC BY 4.0",
+    "people": "real-photo-untouched",
+    "sources": [
+      "https://www.youtube.com/watch?v=kXsheUv7YC4"
+    ]
+  },
+  {
+    "title": "Next AI Capital",
+    "kind": "image",
+    "file": "thumb-kcrL9HMupbE.png",
+    "size": "1280x720",
+    "videoId": "kcrL9HMupbE",
+    "alt": "A real frame of a speaker from a Vancouver AI talk arguing Vancouver is the next AI capital of the world, with a navy title band reading Next AI Capital.",
+    "tool": "Python Pillow (frame composite: real YouTube frame plus navy title band)",
+    "license": "CC BY 4.0",
+    "people": "real-photo-untouched",
+    "sources": [
+      "https://www.youtube.com/watch?v=kcrL9HMupbE"
+    ]
+  },
+  {
+    "title": "Data Storytelling Future",
+    "kind": "image",
+    "file": "thumb-GLKfNwB8mzE.png",
+    "size": "1280x720",
+    "videoId": "GLKfNwB8mzE",
+    "alt": "A real frame of a speaker from a Vancouver AI talk on data storytelling as the future of analytics, with a navy title band reading Data Storytelling Future.",
+    "tool": "Python Pillow (frame composite: real YouTube frame plus navy title band)",
+    "license": "CC BY 4.0",
+    "people": "real-photo-untouched",
+    "sources": [
+      "https://www.youtube.com/watch?v=GLKfNwB8mzE"
+    ]
+  },
+  {
+    "title": "Data Storytelling Works",
+    "kind": "image",
+    "file": "thumb-Mk9hPwR3wCs.png",
+    "size": "1280x720",
+    "videoId": "Mk9hPwR3wCs",
+    "alt": "A real frame of a speaker from a Vancouver AI talk about trying data storytelling, with a navy title band reading Data Storytelling Works.",
+    "tool": "Python Pillow (frame composite: real YouTube frame plus navy title band)",
+    "license": "CC BY 4.0",
+    "people": "real-photo-untouched",
+    "sources": [
+      "https://www.youtube.com/watch?v=Mk9hPwR3wCs"
+    ]
+  },
+  {
+    "title": "AI Video Generation",
+    "kind": "image",
+    "file": "thumb-gzhzap5c_HQ.png",
+    "size": "1280x720",
+    "videoId": "gzhzap5c_HQ",
+    "alt": "A real frame from a Vancouver AI hackathon walk-through on generating videos with Midjourney, Sora and Runway, with a navy title band reading AI Video Generation.",
+    "tool": "Python Pillow (frame composite: real YouTube frame plus navy title band)",
+    "license": "CC BY 4.0",
+    "people": "real-photo-untouched",
+    "sources": [
+      "https://www.youtube.com/watch?v=gzhzap5c_HQ"
+    ]
+  },
+  {
+    "title": "AI Personas from Data",
+    "kind": "image",
+    "file": "thumb-orK6Nnc5oEU.png",
+    "size": "1280x720",
+    "videoId": "orK6Nnc5oEU",
+    "alt": "A real frame from an AI hackathon talk on generating AI personas from survey data, with a navy title band reading AI Personas from Data.",
+    "tool": "Python Pillow (frame composite: real YouTube frame plus navy title band)",
+    "license": "CC BY 4.0",
+    "people": "real-photo-untouched",
+    "sources": [
+      "https://www.youtube.com/watch?v=orK6Nnc5oEU"
+    ]
+  }
+]
