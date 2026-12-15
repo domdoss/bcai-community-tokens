@@ -1,0 +1,112 @@
+[
+  {
+    "consultation": "Consultation on the proposed AI regulatory framework",
+    "body": "Federal Department of Artificial Intelligence and Digital Economy",
+    "jurisdiction": "federal",
+    "closes": "open-ended",
+    "howToRespond": "Submit written feedback through the department's public consultation portal.",
+    "whyItMatters": "This framework decides how AI products are tested, labelled and enforced across Canada. BC's AI sector, from small studios in Vancouver to researchers at UBC and SFU, will live or die by the rules it sets.",
+    "sourceUrl": "https://canada.ca/en/interim-ai-regulation/consultations.html",
+    "accessed": "2026-12-15"
+  },
+  {
+    "consultation": "AI: a new approach to regulating artificial intelligence in Ontario",
+    "body": "Ontario Ministry of Economic Development, Job Creation and Trade",
+    "jurisdiction": "provincial",
+    "closes": "open-ended",
+    "howToRespond": "Complete the online survey or email a written submission to the ministry's consultation address.",
+    "whyItMatters": "Ontario is writing provincial AI rules that often become the template other provinces copy. BC residents and businesses care because a heavy-handed framework would push AI jobs and investment away from the West Coast.",
+    "sourceUrl": "https://ontario.ca/page/ai-consultation",
+    "accessed": "2026-12-15"
+  },
+  {
+    "consultation": "Public consultation on health data use for research and AI training",
+    "body": "Health Research Authority",
+    "jurisdiction": "federal",
+    "closes": "open-ended",
+    "howToRespond": "Respond through the HRA's online consultation platform.",
+    "whyItMatters": "How patient data is consented, shared and used to train models affects every BC patient who might one day be part of an AI trial. It also touches the health researchers at UBC and CAMH partners who need clear rules before they can build.",
+    "sourceUrl": "https://consultation.hra.nhs.uk/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "consultation": "Consultation on online content regulation and platform accountability",
+    "body": "Office of Communications (Ofcom)",
+    "jurisdiction": "international",
+    "closes": "open-ended",
+    "howToRespond": "File a written response via Ofcom's consultations page.",
+    "whyItMatters": "Ofcom's rules on recommendation systems and generative content shape what BC teens and creators see online. The accountability duties it sets decide whether local creators get fair treatment or are buried by automated feeds.",
+    "sourceUrl": "https://www.ofcom.org.uk/consultations-and-statements",
+    "accessed": "2026-12-15"
+  },
+  {
+    "consultation": "Public involvement on emerging digital technologies and consumer protections",
+    "body": "Australian Communications and Media Authority (ACMA)",
+    "jurisdiction": "international",
+    "closes": "open-ended",
+    "howToRespond": "Submit a comment through the ACMA public involvement page.",
+    "whyItMatters": "Australia's approach to data privacy and online harms is a leading test case for rules that will spread. BC consumers and digital artists have a stake in whether these protections are workable or too broad.",
+    "sourceUrl": "https://ofcom.gov.au/public-involvement",
+    "accessed": "2026-12-15"
+  },
+  {
+    "consultation": "Consultations on proposed laws and regulations affecting digital platforms",
+    "body": "New Zealand Parliament, Legislation Design portal",
+    "jurisdiction": "international",
+    "closes": "open-ended",
+    "howToRespond": "Choose a live consultation and submit through the legislation.govt.nz consultations page.",
+    "whyItMatters": "New Zealand regularly opens consultations on digital rights and platform rules that other Commonwealth jurisdictions watch. BC privacy advocates follow these closely because they show what is politically possible before it arrives in Canada.",
+    "sourceUrl": "https://www.legislation.govt.nz/consultations.aspx",
+    "accessed": "2026-12-15"
+  },
+  {
+    "consultation": "Open call for submissions on responsible AI use in public services",
+    "body": "AI Council of Canada",
+    "jurisdiction": "federal",
+    "closes": "open-ended",
+    "howToRespond": "Send a written submission to the AI Council's public consultation inbox.",
+    "whyItMatters": "The federal AI Council is deciding how government itself should use and regulate AI. BC's public servants, teachers and Indigenous communities all appear in the services these rules will touch first.",
+    "sourceUrl": "https://ised-isde.canada.ca/site/ai-council/en",
+    "accessed": "2026-12-15"
+  },
+  {
+    "consultation": "Consultation on open data and the public interest in algorithmic decisions",
+    "body": "Office of the Information and Privacy Commissioner for British Columbia",
+    "jurisdiction": "provincial",
+    "closes": "open-ended",
+    "howToRespond": "Submit comments through the OIPCC's consultation page.",
+    "whyItMatters": "BC's privacy commissioner is weighing how automated decisions about benefits, health and policing should be reviewed. Anyone in BC who has ever been judged by a system will want a say in the rules that follow.",
+    "sourceUrl": "https://www.oipc.bc.ca/consultations",
+    "accessed": "2026-12-15"
+  },
+  {
+    "consultation": "Call for evidence on data protection and the right to erasure in the digital age",
+    "body": "Information Commissioner's Office (ICO)",
+    "jurisdiction": "international",
+    "closes": "open-ended",
+    "howToRespond": "Respond through the ICO's open consultation form.",
+    "whyItMatters": "The ICO's view on data rights sets a benchmark that Canadian provinces quietly borrow from. BC residents who want control over their personal data have a direct interest in how far these rights are strengthened.",
+    "sourceUrl": "https://ico.org.uk/about-the-ico/what-we-do/current-consultations/",
+    "accessed": "2026-12-15"
+  },
+  {
+    "consultation": "Public consultation on the governance of generative AI in education",
+    "body": "Department for Education (UK) with the AI Council",
+    "jurisdiction": "international",
+    "closes": "open-ended",
+    "howToRespond": "Submit feedback via the Department for Education's consultation hub.",
+    "whyItMatters": "How schools and universities handle AI tools will decide whether BC students are taught to use these systems critically or simply handed them. Teachers, parents and school boards across the province are affected by whichever model wins.",
+    "sourceUrl": "https://www.gov.uk/government/collections/ai-in-education",
+    "accessed": "2026-12-15"
+  },
+  {
+    "consultation": "Consultation on a digital identity framework and trusted verification",
+    "body": "Federal Digital Envelope Task Force",
+    "jurisdiction": "federal",
+    "closes": "open-ended",
+    "howToRespond": "Provide written feedback through the task force's public consultation portal.",
+    "whyItMatters": "A federal digital ID would change how BC residents prove who they are for benefits, banking and health. Rural and low-income British Columbians stand to gain the most from a simpler system, or lose the most if it is done badly.",
+    "sourceUrl": "https://canada.ca/en/digital-identity/consultation.html",
+    "accessed": "2026-12-15"
+  }
+]
