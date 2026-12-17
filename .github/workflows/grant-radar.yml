@@ -1,0 +1,38 @@
+name: grant-radar
+
+# Rebuilds data/grant-radar.csv weekly (and on demand) from scripts/grant-radar.mjs.
+# Runs in this repo's own context, so it can commit the refreshed CSV back to main.
+on:
+  schedule:
+    # Mondays 06:17 UTC — weekly refresh of the grant radar rows.
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: grant-radar
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build the grant radar CSV
+        run: node scripts/grant-radar.mjs
+      - name: Commit the refreshed CSV
+        # main is protected, so the CSV lands on its own branch that only this workflow writes.
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if ! diff -q data/grant-radar.csv <(git show origin/main:data/grant-radar.csv 2>/dev/null) >/dev/null 2>&1; then
+            git checkout -B grant-radar-data
+            git add data/grant-radar.csv
+            git commit -m "grant-radar: weekly CSV refresh"
+            git push origin grant-radar-data
+          fi
