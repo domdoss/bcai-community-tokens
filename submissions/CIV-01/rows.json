@@ -1,0 +1,162 @@
+[
+  {
+    "item": "City of Vancouver launches a public AI chatbot on vancouver.ca",
+    "who": "City of Vancouver",
+    "date": "2025-03-15",
+    "kind": "other",
+    "status": "in-progress",
+    "whatItMeans": "The City deployed a public-facing AI system with an operating window of 4:30 pm to 8:30 am daily, a feedback survey, and oversight described as sitting with a City AI Advisory Committee. The announcement does not name the vendor or model.",
+    "sourceUrl": "https://vancouver.ca/news-calendar/new-ai-chatbot-improves-access-to-city-information-march-2025.aspx",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "Council defeats Lucy Maloney motion for a data-centre regulation framework",
+    "who": "Vancouver City Council, ABC majority, with OneCity's Lucy Maloney moving",
+    "date": "2026-07-25",
+    "kind": "motion",
+    "status": "defeated",
+    "whatItMeans": "The motion asked staff to create a regulatory framework for building any AI data centres in the city. The ABC majority defeated it, so no framework exists and proposals are decided case by case.",
+    "sourceUrl": "https://opendata.vancouver.ca/explore/dataset/council-voting-records/",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "ABC majority defers the Mount Pleasant data centre rezoning decision until after the election",
+    "who": "Vancouver City Council, ABC majority",
+    "date": "2026-08-11",
+    "kind": "other",
+    "status": "in-progress",
+    "whatItMeans": "The public hearing on the rezoning required for the federal Telus AI data centre was moved to after the October 2026 election, so council had not yet decided whether to approve it as of the accessed date.",
+    "sourceUrl": "https://thetyee.ca/News/2026/08/11/Where-Vancouver-Parties-Stand-AI/",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "Federal and Telus announcement of two AI data centres in Vancouver",
+    "who": "Government of Canada and Telus",
+    "date": "2025-08-01",
+    "kind": "other",
+    "status": "in-progress",
+    "whatItMeans": "The federal government and Telus announced plans to build two AI data centres in the city, which set off the municipal debate over rezoning, land use and council authority that ran through the 2026 election campaign.",
+    "sourceUrl": "https://www.nationalobserver.com/2026/07/17/news/vancouver-ai-data-centres-motion",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "VSB staff plan for Microsoft Copilot accounts for students 13 and older",
+    "who": "Vancouver School Board staff",
+    "date": "2026-05-01",
+    "kind": "staff-report",
+    "status": "in-progress",
+    "whatItMeans": "School board staff presented the plan at an education plan committee meeting and students received Microsoft Copilot accounts in spring 2026. Trustees set district direction but did not have a vote on the rollout itself.",
+    "sourceUrl": "https://vancouver.ca/your-government/2026-candidate-information.aspx",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "COPE calls for a pause on student generative AI use and a moratorium on new data centre builds",
+    "who": "Coalition of Progressive Electors (COPE)",
+    "date": "2026-08-11",
+    "kind": "campaign-commitment",
+    "status": "promised",
+    "whatItMeans": "COPE was the first party public with its stance: a pause on Microsoft Copilot accounts and student generative AI use pending community consultation, and a moratorium on all new AI data centre builds until regulations protecting environment and residents are in place.",
+    "sourceUrl": "https://www.votecope.ca/stephanieformayor",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "Vote Vancouver position on AI chatbots in schools and data centre conditions",
+    "who": "Rebecca Bligh, Vote Vancouver mayoral candidate",
+    "date": "2026-08-11",
+    "kind": "public-statement",
+    "status": "promised",
+    "whatItMeans": "Bligh said student well-being and technology decisions belong in consultation with students, families and teachers, and that any data centre infrastructure should deliver clear public benefits through energy efficiency, waste heat recovery where feasible, and careful case-by-case evaluation.",
+    "sourceUrl": "https://www.votevancouver.ca/",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "Green Party of Vancouver concerns on AI data centres without an official position yet",
+    "who": "Green Party of Vancouver, campaign manager Nick Poppell",
+    "date": "2026-08-11",
+    "kind": "public-statement",
+    "status": "no-action-yet",
+    "whatItMeans": "The Greens are concerned about land use, noise, energy and water impacts of data centres but have no official position yet; they are working through it in their platform process. On student chatbots they want safe, critical, ethical use with real concerns studied seriously.",
+    "sourceUrl": "https://petefry.ca/",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "ABC Vancouver has no released platform or stated position on AI data centres and school chatbots",
+    "who": "A Better City Vancouver, with Mayor Ken Sim",
+    "date": "2026-08-11",
+    "kind": "public-statement",
+    "status": "no-action-yet",
+    "whatItMeans": "ABC did not release an election platform and did not answer The Tyee's questions on data centres or student chatbots. Mayor Sim has publicly favoured the Telus project and says he runs 11 AI agents for work outside his mayoral role.",
+    "sourceUrl": "https://abcvancouver.ca/2026/02/mayor-ken-sim-announces-re-election-bid-vows-to-keep-fighting-for-vancouver/",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "Vancouver Liberals question using expensive land for data centres amid a housing shortage",
+    "who": "Kareem Allam, Vancouver Liberals mayoral candidate",
+    "date": "2026-08-11",
+    "kind": "public-statement",
+    "status": "no-action-yet",
+    "whatItMeans": "Allam asked why the city would use its most expensive land for AI data centres given the housing shortage. The party has not declared school trustee candidates and has no council action on the topic yet.",
+    "sourceUrl": "https://www.vancouverliberals.com/where_do_vancouver_parties_stand_on_ai",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "OneCity says its data centre motion was about where and when, not a ban",
+    "who": "William Azaroff, OneCity mayoral candidate",
+    "date": "2026-08-11",
+    "kind": "public-statement",
+    "status": "no-action-yet",
+    "whatItMeans": "Azaroff said Maloney's defeated motion was not a ban on data centres but a way to help the city determine where, when and if they should be built, arguing Vancouver has a comparative advantage in clean energy for the sector.",
+    "sourceUrl": "https://www.onecityvancouver.ca/william_azaroff",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "COPE and mayoral candidate Stephanie Allen end her campaign",
+    "who": "Stephanie Allen and COPE Vancouver",
+    "date": "2026-09-02",
+    "kind": "public-statement",
+    "status": "no-action-yet",
+    "whatItMeans": "Allen and COPE announced on September 2 that they were ending the mayoral campaign, leaving Pete Fry as the lone progressive candidate after William Azaroff exited on September 8.",
+    "sourceUrl": "https://www.cbc.ca/news/canada/british-columbia/cope-mayor-allen-withdraws-9.7329958",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "William Azaroff exits the Vancouver mayoral race",
+    "who": "William Azaroff, OneCity",
+    "date": "2026-09-08",
+    "kind": "public-statement",
+    "status": "no-action-yet",
+    "whatItMeans": "Azaroff exited the mayoral race, leaving Pete Fry as the lone progressive candidate against incumbent Ken Sim in the October 2026 election.",
+    "sourceUrl": "https://www.straight.com/city-culture/ken-sims-old-chief-of-staff-is-gunning-for-his-job-will-voters-give-it-to-him",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "Pete Fry elected mayor of Vancouver in the October 2026 municipal election",
+    "who": "Vancouver voters, Pete Fry of the Green Party of Vancouver",
+    "date": "2026-10-17",
+    "kind": "other",
+    "status": "passed",
+    "whatItMeans": "Fry was elected mayor in a landslide over incumbent Ken Sim after record advance turnout, giving the Greens the top civic office and shifting council dynamics on AI and data-centre questions.",
+    "sourceUrl": "https://results.vancouver.ca/results-list-view.html",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "New mayor and council begin their term with no AI-specific actions on record yet",
+    "who": "Mayor Pete Fry and Vancouver City Council",
+    "date": "2026-10-17",
+    "kind": "other",
+    "status": "no-action-yet",
+    "whatItMeans": "As of the accessed date, no council agenda item, motion, bylaw or budget line specifically about AI, data centres, tech jobs or digital services has been located for the new council term. The first hundred days lands in late January 2027.",
+    "sourceUrl": "https://vancouver.ca/your-government/2026-election.aspx",
+    "accessed": "2026-12-17"
+  },
+  {
+    "item": "Voter guide records that candidate positions on municipal AI uses, registers and procurement are largely absent",
+    "who": "BC + AI Ecosystem Association, guide compilers",
+    "date": "2026-09-27",
+    "kind": "other",
+    "status": "unknown",
+    "whatItMeans": "The published guide covers 8 of 8 candidates across nine AI question areas; most individual positions are marked unclear or no public position located, with conditional party-level marks for Hardwick and Bligh. It is the baseline against which the new council's first hundred days will be checked.",
+    "sourceUrl": "https://bc-ai.ca/vancouver-civic-ai-voter-guide-2026/candidates",
+    "accessed": "2026-12-17"
+  }
+]
