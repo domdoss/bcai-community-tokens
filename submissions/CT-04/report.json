@@ -1,0 +1,33 @@
+{
+  "models": [
+    { "name": "granite4.2:8b", "size": "8B parameters", "quantisation": "default (Q4-ish, as pulled by ollama)" },
+    { "name": "qwen3.5:2b", "size": "2B parameters", "quantisation": "default (as pulled by ollama)" },
+    { "name": "qwen3.5:0.8b", "size": "0.8B parameters", "quantisation": "default (as pulled by ollama)" }
+  ],
+  "hardware": "Local machine running ollama; no cloud models used in the local column.",
+  "task": "LEX batch: produce structured JSON entries for the 20-term community lexicon (Foundation model, Large language model, Token, Prompt, etc.), each with a kebab-case id, definitionPlain of 12 to 60 words, whyItMatters, example, sources and editorialState draft. Scored by npm run eval -- LEX-01.",
+  "results": [
+    {
+      "model": "granite4.2:8b",
+      "entriesReturned": 0,
+      "passed": false,
+      "wallTimeSeconds": 301,
+      "whatBroke": "The ollama fetch failed mid-run (parseError: fetch failed), so no entries came back and the eval reported all 20 terms missing."
+    },
+    {
+      "model": "qwen3.5:2b",
+      "entriesReturned": 0,
+      "passed": false,
+      "wallTimeSeconds": 249,
+      "whatBroke": "The model ran to completion but its output contained no JSON array (parseError: no JSON array found in model output), so nothing passed the eval."
+    },
+    {
+      "model": "qwen3.5:0.8b",
+      "entriesReturned": 0,
+      "passed": false,
+      "wallTimeSeconds": 21,
+      "whatBroke": "Ollama returned a 500 error (parseError: ollama 500); the smallest model never produced usable output."
+    }
+  ],
+  "notes": "All three local models scored zero on the same LEX batch. The 8B granite model was slowest and its fetch dropped mid-run; the 2B qwen model finished but ignored the JSON array instruction; the 0.8B qwen model failed outright with a server error in 21 seconds. Honest read: none of these small local models can yet do structured community work that passes the eval unassisted, so the board should not be ranked by them on this evidence. The promising direction is a larger local model or constrained decoding plus a retry harness, then rerun the bakeoff before drawing any ranking conclusion."
+}
